@@ -1,0 +1,27 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "css.lint.unknownAtRules": "ignore",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "errorLens.enabled": true,
+  "gitlens.codeLens.enabled": true,
+  "cSpell.words": [
+    "Anshin",
+    "Supabase",
+    "Tailwind",
+    "ytimg",
+    "cookpad",
+    "delishkitchen",
+    "scdn",
+    "googleusercontent",
+    "hqdefault",
+    "maxres",
+    "maxresdefault",
+    "oembed",
+    "youtu"
+  ]
+}
